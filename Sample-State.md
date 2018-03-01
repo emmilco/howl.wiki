@@ -8,7 +8,7 @@
         full_name: "Bob Robertson",
         bio: "",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
-        creation_date: 2018-02-27
+        creation_date: "2018-02-27 10:23:54"
         },
         
       417: {
@@ -16,7 +16,7 @@
         full_name: "Sarah Gwondon",
         bio: "",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
-        creation_date: 2018-02-27
+        creation_date: "2018-02-27 10:23:54"
         },
 
       379: {
@@ -24,7 +24,7 @@
         full_name: "Rex Farley",
         bio: "",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
-        creation_date: 2018-02-27
+        creation_date: "2018-02-27 10:23:54"
         }
       },
       
@@ -34,7 +34,8 @@
         title: "Why gondolas are on the wane in America",
         author_id: 379,
         featured_image_url: "http://www.unsplash.com/fakeimage.png",
-        publish_date: 2018-02-27
+        publish_date: "2018-02-27 10:23:54",
+        chunks: [ 66402, 22989, 50837, 37930, 15286 ]
         },
         
       2343: {
@@ -42,7 +43,8 @@
         title: "How nouns became verbs",
         author_id: 379,
         featured_image_url: "http://www.unsplash.com/fakeimage.png",
-        publish_date: 2018-02-27
+        publish_date: "2018-02-27 10:23:54",
+        chunks: [ 85402, 2989, 35087, 7370, 51586 ]
         },
 
       5464: {
@@ -50,7 +52,8 @@
         title: "American Apocalypse: The Decline of US Steel",
         author_id: 379,
         featured_image_url: "http://www.unsplash.com/fakeimage.png",
-        publish_date: 2018-02-27
+        publish_date: "2018-02-27 10:23:54",
+        chunks: [ 2854, 4289, 5087, 3720, 5586, 632, 2968 ]
         }
       },
 
@@ -84,7 +87,8 @@
         id: 31949,
         author_id: 379,
         article_id: 1934,
-        publish_date: 2018-02-27
+        publish_date: "2018-02-27 10:23:54",
+        chunks: [ 4142, 2132 ]
         },
         
       42333: {
@@ -92,14 +96,16 @@
         author_id: 379,
         parent_id: 31949,
         article_id: 1934,
-        publish_date: 2018-02-27
+        publish_date: "2018-02-27 10:23:54",
+        chunks: [ 6142, 2172 ]
         },
 
       65444: {
         id: 65444,
         author_id: 379,
         article_id: 1934,
-        publish_date: 2018-02-27
+        publish_date: "2018-02-27 10:23:54",
+        chunks: [ 7232 ]
         }
       }
     },
