@@ -20,7 +20,6 @@ All columns have datatype string unless otherwise specified.
 **Chunk**
 * id, integer, primary key
 * chunkable_id, integer
-* article_id, integer
 * text
 * url
 * ord, integer
