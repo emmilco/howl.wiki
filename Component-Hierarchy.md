@@ -139,7 +139,7 @@
 						- Short Bio
 						- Follow Button
 					- Comments Section
-						- “Responses” Heading (Just Text, <h3>)
+						- “Responses” Heading (Just Text, h3)
 						- Comment Form
 							- Form Header
 								- Current User Avatar
