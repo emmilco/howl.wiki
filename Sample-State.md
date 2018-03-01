@@ -83,6 +83,7 @@
       31949: {
         id: 31949,
         author_id: 379,
+        article_id: 1934,
         publish_date: 2018-02-27
         },
         
@@ -90,12 +91,14 @@
         id: 42333,
         author_id: 379,
         parent_id: 31949,
+        article_id: 1934,
         publish_date: 2018-02-27
         },
 
       65444: {
         id: 65444,
         author_id: 379,
+        article_id: 1934,
         publish_date: 2018-02-27
         }
       }
