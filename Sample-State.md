@@ -82,14 +82,12 @@
     comments: {
       31949: {
         id: 31949,
-        title: "Why gondolas are on the wane in America",
         author_id: 379,
         publish_date: 2018-02-27
         },
         
       42333: {
         id: 42333,
-        title: "How nouns became verbs",
         author_id: 379,
         parent_id: 31949,
         publish_date: 2018-02-27
@@ -97,7 +95,6 @@
 
       65444: {
         id: 65444,
-        title: "American Apocalypse: The Decline of US Steel",
         author_id: 379,
         publish_date: 2018-02-27
         }
