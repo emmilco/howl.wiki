@@ -1,7 +1,7 @@
 ```
 Back-end Routes
 
-RESOURCE    ACTION       ROUTE           METHOD
+RESOURCE    ACTION       ROUTE               METHOD
 
 users       #create      /api/users          POST
 users       #show        /api/users/:id      GET
