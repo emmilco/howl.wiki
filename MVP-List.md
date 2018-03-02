@@ -1,6 +1,6 @@
-* Stories
-* Commenting on stories
-* Follows and feed
+* Articles
+* Commenting on Articles
+* Follows and Feed
 * Likes
-* Bonus: Topics/categories
-* Bonus: Bookmarks
+* Bonus: Topics/Topic-Channels
+* Bonus: Enhanced Editing
