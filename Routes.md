@@ -3,29 +3,29 @@ Back-end Routes
 
 RESOURCE    ACTION       ROUTE           METHOD
 
-users       #create      /users          POST
-users       #show        /users/:id      GET
-users       #update      /users/:id      PATCH
-users       #destroy     /users/:id      DELETE
+users       #create      /api/users          POST
+users       #show        /api/users/:id      GET
+users       #update      /api/users/:id      PATCH
+users       #destroy     /api/users/:id      DELETE
 
-session     #create      /session        POST
-session     #destroy     /session        DELETE
+session     #create      /api/session        POST
+session     #destroy     /api/session        DELETE
 
-articles    #create      /articles       POST
-articles    #index       /articles       GET
-articles    #show        /articles/:id   GET
-articles    #update      /articles/:id   PATCH
-articles    #destroy     /articles/:id   DELETE
+articles    #create      /api/articles       POST
+articles    #index       /api/articles       GET
+articles    #show        /api/articles/:id   GET
+articles    #update      /api/articles/:id   PATCH
+articles    #destroy     /api/articles/:id   DELETE
 
-comments    #create      /comments/      POST
-comments    #update      /comments/:id   PATCH
-comments    #destroy     /comments/:id   DELETE
+comments    #create      /api/comments/      POST
+comments    #update      /api/comments/:id   PATCH
+comments    #destroy     /api/comments/:id   DELETE
 
-howls       #create      /howls/         POST
-howls       #destroy     /howls/:id      DELETE
+howls       #create      /api/howls/         POST
+howls       #destroy     /api/howls/:id      DELETE
 
-follows     #create      /follows/       POST
-follows     #destroy     /follows/:id    DELETE
+follows     #create      /api/follows/       POST
+follows     #destroy     /api/follows/:id    DELETE
 
 
 
