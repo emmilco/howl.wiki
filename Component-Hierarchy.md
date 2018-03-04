@@ -1,3 +1,6 @@
+
+## Complete Component Hierarchy
+
 ``` jsx
 <Root>
   <Provider>
