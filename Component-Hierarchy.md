@@ -7,8 +7,22 @@
 ```
 **Note:** `< ... >` designates the Router Switch which selectively renders one of the components listed below.
 
-## Article
+## `ArticleShow`
+* `ArticleShowContainer` + `ArticleShow`
+* Route: `/#/articles/:articleId`
+* State: 
+  * `articles[:articleId]`
+  * `users[articles[:articleId].author_id]`
+  * `chunks` selected using `articles[:articleId].chunks`
+  
+
 ``` jsx
+<Article>
+  <ArticleHeader>
+  <SocialSidebar>
+  <ArticleBody>
+  <ArticleFooter>
+<CommentsSection>
 ```
 
 
