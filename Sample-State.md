@@ -114,7 +114,12 @@
     },
 
   ui: {},
-  errors: {}
+  errors: {},
+  session: {
+    currentUser: {
+      id: 379
+      }
+    }
 }
 
 
