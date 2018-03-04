@@ -10,20 +10,113 @@
 ## `ArticleShow`
 * `ArticleShowContainer` + `ArticleShow`
 * Route: `/#/articles/:articleId`
-* State: 
+* State:
   * `articles[:articleId]`
   * `users[articles[:articleId].author_id]`
   * `chunks` selected using `articles[:articleId].chunks`
-  
+* Components:
+  * `Article`
+    * `ArticleHeader`
+    * `SocialSidebar`
+    * `ArticleBody`
+    * `ArticleFooter`
+  * `CommentsSection`
+    * `CommentForm`
+    * `CommentsFeed`
 
-``` jsx
-<Article>
-  <ArticleHeader>
-  <SocialSidebar>
-  <ArticleBody>
-  <ArticleFooter>
-<CommentsSection>
-```
+### `ArticleHeader`
+*TODO: wireframe*
+
+### `SocialSidebar`
+*TODO: wireframe*
+
+### `ArticleBody`
+*TODO: wireframe*
+
+### `ArticleFooter`
+*TODO: wireframe*
+
+## `CommentsFeed`
+* `CommentsFeedContainer` + `CommentsFeed`
+* State:
+  * `comments` fetched using `:articleId`
+* Components:
+  * `Comment`
+    * `CommentHeader`
+    * `CommentBody`
+
+### `Comment`
+*TODO: wireframe*
+
+## `ArticleEdit`
+* `ArticleEditContainer` + `ArticleEdit`
+* Route: `/#/articles/:articleId/edit`
+* State:
+  * `articles[:articleId]`
+  * `session.currentUser`
+  * `chunks` selected using `articles[:articleId].chunks`
+* Components:
+    * `UserHeader`
+    * `ArticleTitleEditor`
+    * `ArticleBodyEditor`
+      * `Chunk`
+      * `ChunkContentTypeMenu`
+      * `ChunkStyleMenu`
+
+### `UserHeader`
+*TODO: wireframe*
+
+### `ArticleTitleEditor`
+*TODO: wireframe*
+
+### `ArticleBodyEditor`
+*TODO: wireframe*
+
+## New Article
+* `ArticleCreateContainer` + `ArticleEdit`
+* Route: `/#/articles/new`
+* State:
+  * `session.currentUser`
+
+**Note:** Five seconds after first idle after initial input article is
+saved to database via AJAX request and its state is mapped to `articles[id]`
+in Redux store.  From this point onward the normal behavior of `ArticleEdit`
+takes over.
+
+## `UserShow`
+* `UserShowContainer` + `UserShow`
+* Route: `/#/users/:userId`
+* State:
+  * `users[:userId]`
+  * `session.currentUser`
+  * `articles` selected using `users[:userId].articles`
+* Components:
+    * `UserShowHeader`
+    * `UserShowTabs`
+    * `UserShowArticleFeed`
+      * `UserShowArticleFeedItem`
+
+## `MyProfile`
+Alias for `/#/users/${currentUser.id}`
+
+## `ContentManager`
+* `ContentManagerContainer` + `ContentManager`
+* Route: `/#/manage-content`
+* State:
+  * `users[session.currentUser.id]`
+  * `drafts` selected from `articles` using `users[session.currentUser.id].articles`
+  * `published` selected from `articles` using `users[session.currentUser.id].articles`
+* Components:
+    * `UserShowHeader`
+    * `ContentManagerTabs`
+    * `ContentManagerDraftsFeed`
+      * `ContentManagerDraftsFeedItem`
+    * `ContentManagerArticlesFeed`
+      * `ContentManagerArticlesFeedItem`
+
+## `Settings`
+
+## Session
 
 
 ## Complete Component Hierarchy
