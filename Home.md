@@ -1,13 +1,10 @@
 Welcome to the howl wiki!
 
-[Howl Heroku]() (Not yet deployed.)
+[Howl Live]() (Not yet deployed.)
 
-Wiki Pages are linked in the sidebar on the right.  
-
-**MVP Feature List**
-* Articles
-* Commenting on Articles
-* Follows and Feed
-* Likes
-* Bonus: Topics/Topic-Channels
-* Bonus: Enhanced Editing
++ [MVP list](https://github.com/emmilco/howl/wiki/MVP-List)
++ [Schema](https://github.com/emmilco/howl/wiki/Database-Schema)
++ [Routes](https://github.com/emmilco/howl/wiki/Routes)
++ [Sample State](https://github.com/emmilco/howl/wiki/Sample-State)
++ [Component Hierarchy](https://github.com/emmilco/howl/wiki/Component-Hierarchy)
++ [Wireframes](https://github.com/emmilco/howl/wiki/Wireframes)
