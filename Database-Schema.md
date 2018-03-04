@@ -69,7 +69,7 @@ timestamps| datetime
 column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
-tag_name | string
+tag_name | string | not null
 timestamps | datetime
 
 ## **Tagging**
