@@ -1,4 +1,4 @@
-```
+``` jsx
   <Root>
     <Provider>
       <HashRouter>
@@ -116,5 +116,4 @@
       </HashRouter>
     </Provider>
   </Root>
-);
 ```
