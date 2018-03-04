@@ -24,7 +24,8 @@
         full_name: "Rex Farley",
         bio: "",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
-        creation_date: "2018-02-27 10:23:54"
+        creation_date: "2018-02-27 10:23:54",
+        articles: [ 114, 34, 1442 ]
         }
       },
       
