@@ -40,5 +40,5 @@ ROUTE                         NAME / DESCRIPTION
 /articles/:articleId/edit     user-restricted article edit page
 /articles/new                 compose article page with autosave
 /settings                     user control panel
-/manage-articles              control panel for current user's articles
+/manage-content               control panel for current user's articles and comments
 ```
