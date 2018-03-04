@@ -1,3 +1,16 @@
+## Top Level Components
+``` jsx
+<Root>
+  <App>
+    <Header>
+    < ... >
+```
+**Note:** `< ... >` designates the Router Switch which selectively renders one of the components listed below.
+
+## Article
+``` jsx
+```
+
 
 ## Complete Component Hierarchy
 
