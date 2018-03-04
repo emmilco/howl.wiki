@@ -7,7 +7,7 @@
 ```
 **Note:** `< ... >` designates the Router Switch which selectively renders one of the components listed below.
 
-## `ArticleShow`
+## ArticleShow
 * `ArticleShowContainer` + `ArticleShow`
 * Route: `/#/articles/:articleId`
 * State:
@@ -36,7 +36,7 @@
 ### `ArticleFooter`
 *TODO: wireframe*
 
-## `CommentsFeed`
+## CommentsFeed
 * `CommentsFeedContainer` + `CommentsFeed`
 * State:
   * `comments` fetched using `:articleId`
@@ -48,7 +48,7 @@
 ### `Comment`
 *TODO: wireframe*
 
-## `ArticleEdit`
+## ArticleEdit
 * `ArticleEditContainer` + `ArticleEdit`
 * Route: `/#/articles/:articleId/edit`
 * State:
@@ -77,7 +77,7 @@ AJAX request is sent to create a new article with one empty chunk,
 title "Untitled", and `currentUser` as author.  User is then shown the
 `ArticleEdit` view for that article, with route updated to `/#/articles/:articleId/edit`
 
-## `UserShow`
+## UserShow
 * `UserShowContainer` + `UserShow`
 * Route: `/#/users/:userId`
 * State:
@@ -90,10 +90,10 @@ title "Untitled", and `currentUser` as author.  User is then shown the
     * `UserShowArticleFeed`
       * `UserShowArticleFeedItem`
 
-## `MyProfile`
+## MyProfile
 Alias for `/#/users/${currentUser.id}`
 
-## `ContentManager`
+## ContentManager
 * `ContentManagerContainer` + `ContentManager`
 * Route: `/#/manage-content`
 * State:
@@ -110,7 +110,7 @@ Alias for `/#/users/${currentUser.id}`
 
 *TODO: wireframe*
 
-## `Settings`
+## Settings
 
 * `SettingsContainer` + `Settings`
 * Route: `/#/settings`
@@ -133,7 +133,7 @@ Alias for `/#/users/${currentUser.id}`
 *TODO: wireframe*
 
 
-## `Homepage`
+## Homepage
 * `HomepageContainer` + `Homepage`
 * Route: `/#/`
 * State:
