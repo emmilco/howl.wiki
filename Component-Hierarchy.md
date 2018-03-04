@@ -73,15 +73,9 @@
 *TODO: wireframe*
 
 ## New Article
-* `ArticleCreateContainer` + `ArticleEdit`
-* Route: `/#/articles/new`
-* State:
-  * `session.currentUser`
-
-**Note:** Five seconds after first idle after initial input article is
-saved to database via AJAX request and its state is mapped to `articles[id]`
-in Redux store.  From this point onward the normal behavior of `ArticleEdit`
-takes over.
+AJAX request is sent to create a new article with one empty chunk,
+title "Untitled", and `currentUser` as author.  User is then shown the
+`ArticleEdit` view for that article, with route updated to `/#/articles/:articleId/edit`
 
 ## `UserShow`
 * `UserShowContainer` + `UserShow`
@@ -114,9 +108,48 @@ Alias for `/#/users/${currentUser.id}`
     * `ContentManagerArticlesFeed`
       * `ContentManagerArticlesFeedItem`
 
+*TODO: wireframe*
+
 ## `Settings`
 
+* `SettingsContainer` + `Settings`
+* Route: `/#/settings`
+* State:
+  * `users[session.currentUser.id]`
+
+* Components:
+    * `SettingsForm`
+
 ## Session
+* `SignupForm`
+* `SigninForm`
+* State:
+  `session.currentUser.id`
+
+### `SignupForm`
+*TODO: wireframe*
+
+### `SigninForm`
+*TODO: wireframe*
+
+
+## `Homepage`
+* `HomepageContainer` + `Homepage`
+* Route: `/#/`
+* State:
+  * `users[session.currentUser.id].followees`
+  * `articles` composed by `followees`
+* Components:
+  * `FeaturedArticles`
+    * `MainFeed`
+      * `MainFeedItem`
+
+### `FeaturedArticles`
+*TODO: wireframe*
+
+### `MainFeed`
+*TODO: wireframe*
+
 
 
 ## Complete Component Hierarchy
