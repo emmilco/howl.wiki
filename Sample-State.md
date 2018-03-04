@@ -25,7 +25,8 @@
         bio: "",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
         creation_date: "2018-02-27 10:23:54",
-        articles: [ 114, 34, 1442 ]
+        articles: [ 114, 34, 1442 ],
+        followees: [ 379, 417, 244 ]
         }
       },
       
