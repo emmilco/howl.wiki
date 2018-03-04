@@ -80,7 +80,7 @@
                 </CommentsSection>
               </ArticleShow>
             </Route>
-            <Route path='/articles/:articleId/edit'> // Renders ArticleShow
+            <Route path='/articles/:articleId/edit'> // Renders ArticleEdit
               <ArticleEdit> // connected component
                 <UserHeader /> // reuse comment header
                 <ArticleTitle />
@@ -91,6 +91,46 @@
                   <ChunkStyleMenu /> // rendered when content in Chunk is double-clicked
                 </ArticleBody>
               </ArticleEdit>
+            </Route>
+            <Route path='/articles/new'> // Renders ArticleEdit with Empty Content
+              <ArticleEdit />
+            </Route>
+            <Route path='/users/:userId'> // Renders UserShow
+              <UserShow>
+                <UserShowHeader />
+                <UserShowTabs />
+                <UserShowArticleFeed>
+                  <UserShowArticleFeedItem />
+                </UserShowArticleFeed>
+              </UserShow>
+            </Route>
+            <Route path='/profile'> // Renders MyProfile (analogous to UserShow)
+              <MyProfile>
+                <MyProfileHeader /> // Includes edit toggle to change name,avatar,bio
+                <UserShowTabs />
+                <UserShowArticleFeed>
+                  <UserShowArticleFeedItem />
+                </UserShowArticleFeed>
+              </MyProfile>
+            </Route>
+            <Route path='/settings'> // Renders MySettings
+              <SettingsPage>
+                <SettingsListItem /> // Email, Password Update, etc.
+              </SettingsPage>
+            </Route>
+            <Route path='/manage-content'> // Renders ContentManager
+              <ContentManager>
+                <ContentManagerHeader>
+                  <ComposeButton />
+                </ContentManagerHeader>
+                <ContentManagerTabs />
+                <ContentManagerDraftsFeed>
+                  <ContentManagerDraftsFeedItem />
+                </ContentManagerDraftsFeed>
+                <ContentManagerArticlesFeed>
+                  <ContentManagerArticlesFeedItem />
+                </ContentManagerArticlesFeed>
+              </ContentManager>
             </Route>
             <Route path='/'> // Renders Homepage
               <Homepage> // Connected component, passes props to subordinates
