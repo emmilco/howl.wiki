@@ -1,3 +1,5 @@
+**Note:** *The following outline is a UI-oriented version of the Component Hierarchy.*
+
 - Howl
 	- App
 		- NavBar
