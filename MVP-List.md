@@ -1,9 +1,9 @@
 1. New account creation, login, and guest/demo login
-  + Users can create account
-  + Users can login/logout
-  + Guest login
-  + Correct styling for login/signup forms
-  + Seeds (users)
+*   Users can create account
+*   Users can login/logout
+*   Guest login
+*   Correct styling for login/signup forms
+*   Seeds (users)
 2. A production README
 3. Hosting on Heroku
 4. Articles
