@@ -34,6 +34,8 @@ ord | integer | not null, indexed
 content_type | string | in: [paragraph, h1, h2, h3, pull_quote, block_quote, divider, image], not null, default: "paragraph"
 timestamps| datetime
 
+*chunkable_id references either Article or Comment.
+
 ## **Comment**
 
 column name | data type | details
