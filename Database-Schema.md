@@ -1,9 +1,10 @@
+All columns have datatype string unless otherwise specified.
 
 ## **User**
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 full_name | string | not null
 session_token | string | not null
 password_digest | string | not null
@@ -15,7 +16,7 @@ timestamps| datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 title | string | not null, default: "Untitled"
 author_id | integer | not null, foreign key, indexed
 publish_date| datetime | indexed
@@ -26,7 +27,7 @@ timestamps| datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 chunkable_id | integer | not null, foreign key, indexed
 content | text
 ord | integer | not null, indexed
@@ -37,7 +38,7 @@ timestamps| datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 article_id | integer | not null, foreign key, indexed
 parent_id | integer | foreign key, indexed
 author_id| integer | not null, foreign key, indexed
@@ -47,7 +48,7 @@ timestamps| datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 follower_id | integer | not null, foreign key, indexed
 followee_id | integer | not null, foreign key, indexed
 timestamps| datetime
@@ -56,7 +57,7 @@ timestamps| datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 howlable_id | integer | not null, foreign key, indexed
 howler_id | integer | not null, foreign key, indexed
 timestamps| datetime
@@ -65,7 +66,7 @@ timestamps| datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 tag_name | string
 timestamps | datetime
 
@@ -73,7 +74,7 @@ timestamps | datetime
 
 column name | data type | details
 --- | --- | ---
-id | integer | primary key
+id | integer | not null, primary key
 article_id | integer | not null, foreign key, indexed
 tag_id | integer | not null, foreign key, indexed
 timestamps| datetime
