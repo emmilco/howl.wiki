@@ -4,7 +4,7 @@
    *   Guest login
    *   Correct styling for login/signup forms
    *   Seeds (users)
-# 2. A production README
+# 2. Production README
 # 3. Hosting on Heroku
 # 4. Articles
    + Users can create articles
