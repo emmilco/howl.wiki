@@ -21,8 +21,7 @@
 
       // NOTE: "articles" have been fetched for the user below, indicating
       // that his profile page has been visited.  Note also that his email address
-      // has been fetched, indicating that he is the currentUser, and
-      // he has visited the settings page.
+      // has been fetched, indicating that he is the currentUser.
 
       379: {
         id: 379,
