@@ -1,3 +1,5 @@
+**Note:** Wireframe PDF files are located in `/docs` in the main repository.
+
 # Top Level Components
 ``` jsx
 <Root>
