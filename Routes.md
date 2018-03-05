@@ -1,6 +1,13 @@
+# HTML
 ```
-Back-end Routes
+RESOURCE     ACTION                  ROUTE       METHOD
 
+N/A          static_pages#root       /           GET
+```
+
+
+# API Endpoints
+```
 RESOURCE    ACTION       ROUTE               METHOD
 
 users       #create      /api/users          POST
@@ -26,19 +33,20 @@ howls       #destroy     /api/howls/:id      DELETE
 
 follows     #create      /api/follows/       POST
 follows     #destroy     /api/follows/:id    DELETE
+```
 
 
 
+# Front-end Routes
 
-Front-end Routes
-
+```
 ROUTE                         NAME / DESCRIPTION
 /                             homepage, main article feed
 /users/:userId                user show page, author article feed
 /profile                      profile, article feed for current user
 /articles/:articleId          article show page, includes comment feed
 /articles/:articleId/edit     user-restricted article edit page
-/articles/new                 compose article page with autosave
+/articles/new                 creates new article and redirects to article's edit page
 /settings                     user control panel
 /manage-content               control panel for current user's articles and comments
 ```
