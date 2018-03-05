@@ -1,5 +1,5 @@
 # 1. Users / Auth
-   *   Users can create account
+   *   Users can create accounts
    *   Users can login/logout
    *   Guest login
    *   Correct styling for login/signup forms
