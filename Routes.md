@@ -25,8 +25,8 @@ articles    #index       GET         /api/articles
 articles    #show        GET         /api/articles/:id
 articles    #update      PATCH       /api/articles/:id
 articles    #destroy     DELETE      /api/articles/:id
-articles    #howl        POST        /api/articles/:commentId/howl
-articles    #unhowl      DELETE      /api/articles/:commentId/howl
+articles    #howl        POST        /api/articles/:articleId/howl
+articles    #unhowl      DELETE      /api/articles/:articleId/howl
 
 comments    #index       GET         /api/articles/:articleId/comments/
 comments    #create      POST        /api/comments/
