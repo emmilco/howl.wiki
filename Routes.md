@@ -8,31 +8,33 @@ N/A          static_pages#root       /           GET
 
 # API Endpoints
 ```
-RESOURCE    ACTION       ROUTE               METHOD
+RESOURCE    ACTION       METHOD      ROUTE
 
-users       #create      /api/users          POST
-users       #show        /api/users/:id      GET
-users       #update      /api/users/:id      PATCH
-users       #destroy     /api/users/:id      DELETE
+users       #create      POST        /api/users
+users       #show        GET         /api/users/:id
+users       #update      PATCH       /api/users/:id
+users       #destroy     DELETE      /api/users/:id
+users       #follow      POST        /api/users/:userId/follow
+users       #unfollow    DELETE      /api/users/:userId/follow
 
-session     #create      /api/session        POST
-session     #destroy     /api/session        DELETE
+session     #create      POST        /api/session
+session     #destroy     DELETE      /api/session
 
-articles    #create      /api/articles       POST
-articles    #index       /api/articles       GET
-articles    #show        /api/articles/:id   GET
-articles    #update      /api/articles/:id   PATCH
-articles    #destroy     /api/articles/:id   DELETE
+articles    #create      POST        /api/articles
+articles    #index       GET         /api/articles
+articles    #show        GET         /api/articles/:id
+articles    #update      PATCH       /api/articles/:id
+articles    #destroy     DELETE      /api/articles/:id
+articles    #howl        POST        /api/articles/:commentId/howl
+articles    #unhowl      DELETE      /api/articles/:commentId/howl
 
-comments    #create      /api/comments/      POST
-comments    #update      /api/comments/:id   PATCH
-comments    #destroy     /api/comments/:id   DELETE
+comments    #index       POST        /api/articles/:articleId/comments/
+comments    #create      POST        /api/comments/
+comments    #update      PATCH       /api/comments/:id
+comments    #destroy     DELETE      /api/comments/:id
+comments    #howl        POST        /api/comments/:commentId/howl
+comments    #unhowl      DELETE      /api/comments/:commentId/howl
 
-howls       #create      /api/howls/         POST
-howls       #destroy     /api/howls/:id      DELETE
-
-follows     #create      /api/follows/       POST
-follows     #destroy     /api/follows/:id    DELETE
 ```
 
 
