@@ -27,9 +27,6 @@
 ### `ArticleHeader`
 ![ArticleHeader Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_header_wireframe.png?raw=true)
 
-### `ArticleBody`
-![ArticleBody Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_body_wireframe.png?raw=true)
-
 ### `ArticleFooter`
 ![ArticleFooter Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_footer_wireframe.png?raw=true)
 
