@@ -5,11 +5,12 @@
     <Header>
     < ... >
 ```
-**Note:** `< ... >` designates the Router Switch which selectively renders one of the components listed below.
-
 ### `Header`
 
 ![Header & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
+
+**Note:** `< ... >` designates the Router Switch which selectively renders one of the components listed below.
+
 
 # ArticleShow
 * `ArticleShowContainer` + `ArticleShow`
