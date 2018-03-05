@@ -25,7 +25,7 @@
     * `CommentsFeed`
 
 ### `ArticleHeader`
-*TODO: wireframe*
+![ArticleHeader Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_header_wireframe.png?raw=true)
 
 ### `SocialSidebar`
 *TODO: wireframe*
