@@ -133,15 +133,17 @@ Alias for `/#/users/${currentUser.id}`
     * `MainFeed`
       * `MainFeedItem`
 
+### Header
+
+![Header & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
+
 ### `FeaturedArticles`
 ![Featured Articles Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/featured_articles_wireframe.png?raw=true)
 
 ### `MainFeed`
 ![Homepage Main Feed Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/homepage_main_feed_wireframe.png?raw=true)
 
-# Header
 
-![Heade & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
 
 # Complete Component Hierarchy
 
