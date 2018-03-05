@@ -8,8 +8,8 @@ full_name | string | not null
 session_token | string | not null
 password_digest | string | not null
 bio | string | not null
-avatar_url | string | not null
 timestamps| datetime
+*Note: Users have avatars
 
 ## **Article**
 
@@ -19,15 +19,15 @@ id | integer | not null, primary key
 title | string | not null, default: "Untitled"
 author_id | integer | not null, foreign key, indexed
 publish_date| datetime | indexed
-featured_image_url | string
 timestamps| datetime
+*Note: Articles have featured images.
 
 ## **Chunk**
 
 column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
-chunkable_id | integer | not null, foreign key, indexed
+article_id | integer | not null, foreign key, indexed
 content | text
 ord | integer | not null, indexed
 content_type | string | in: [paragraph, h1, h2, h3, pull_quote, block_quote, divider, image], not null, default: "paragraph"
@@ -41,8 +41,8 @@ column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
 article_id | integer | not null, foreign key, indexed
-parent_id | integer | foreign key, indexed
 author_id| integer | not null, foreign key, indexed
+content | text | not null
 timestamps| datetime
 
 ## **Follow**
@@ -60,6 +60,7 @@ column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
 howlable_id | integer | not null, foreign key, indexed
+howlable_type | string | not null, indexed
 howler_id | integer | not null, foreign key, indexed
 timestamps| datetime
 
