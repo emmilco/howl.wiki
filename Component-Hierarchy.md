@@ -7,6 +7,10 @@
 ```
 **Note:** `< ... >` designates the Router Switch which selectively renders one of the components listed below.
 
+### Header
+
+![Header & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
+
 # ArticleShow
 * `ArticleShowContainer` + `ArticleShow`
 * Route: `/#/articles/:articleId`
@@ -132,10 +136,6 @@ Alias for `/#/users/${currentUser.id}`
   * `FeaturedArticles`
     * `MainFeed`
       * `MainFeedItem`
-
-### Header
-
-![Header & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
 
 ### `FeaturedArticles`
 ![Featured Articles Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/featured_articles_wireframe.png?raw=true)
