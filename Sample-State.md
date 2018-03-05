@@ -38,7 +38,8 @@
         author_id: 379,
         featured_image_url: "http://www.unsplash.com/fakeimage.png",
         publish_date: "2018-02-27 10:23:54",
-        chunks: [ 66402, 22989, 50837, 37930, 15286 ]
+        chunks: [ 66402, 22989, 50837, 37930, 15286 ],
+        current_user_likes: false
         },
         
       2343: {
@@ -47,7 +48,8 @@
         author_id: 379,
         featured_image_url: "http://www.unsplash.com/fakeimage.png",
         publish_date: "2018-02-27 10:23:54",
-        chunks: [ 85402, 2989, 35087, 7370, 51586 ]
+        chunks: [ 85402, 2989, 35087, 7370, 51586 ],
+        current_user_likes: false
         },
 
       5464: {
@@ -57,6 +59,7 @@
         featured_image_url: "http://www.unsplash.com/fakeimage.png",
         publish_date: "2018-02-27 10:23:54",
         chunks: [ 2854, 4289, 5087, 3720, 5586, 632, 2968 ]
+        current_user_likes: false
         }
       },
 
@@ -92,6 +95,7 @@
         article_id: 1934,
         publish_date: "2018-02-27 10:23:54",
         chunks: [ 4142, 2132 ]
+        current_user_likes: false
         },
         
       42333: {
@@ -101,6 +105,7 @@
         article_id: 1934,
         publish_date: "2018-02-27 10:23:54",
         chunks: [ 6142, 2172 ]
+        current_user_likes: false
         },
 
       65444: {
@@ -109,6 +114,7 @@
         article_id: 1934,
         publish_date: "2018-02-27 10:23:54",
         chunks: [ 7232 ]
+        current_user_likes: false
         }
       }
     },
