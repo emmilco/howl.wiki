@@ -27,14 +27,11 @@
 ### `ArticleHeader`
 ![ArticleHeader Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_header_wireframe.png?raw=true)
 
-### `SocialSidebar`
-*TODO: wireframe*
-
 ### `ArticleBody`
-*TODO: wireframe*
+![ArticleBody Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_body_wireframe.png?raw=true)
 
 ### `ArticleFooter`
-*TODO: wireframe*
+![ArticleFooter Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_footer_wireframe.png?raw=true)
 
 # CommentsFeed
 **Note:** The CommentsFeed is rendered only on ArticleShow, and triggered by clicking a button at the bottom of the page.
@@ -47,7 +44,7 @@
     * `CommentBody`
 
 ### `Comment`
-*TODO: wireframe*
+![Comment Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/comment_wireframe.png?raw=true)
 
 # ArticleEdit
 * `ArticleEditContainer` + `ArticleEdit`
@@ -64,14 +61,8 @@
       * `ChunkContentTypeMenu`
       * `ChunkStyleMenu`
 
-### `UserHeader`
-*TODO: wireframe*
-
-### `ArticleTitleEditor`
-*TODO: wireframe*
-
-### `ArticleBodyEditor`
-*TODO: wireframe*
+### `ArticleEdit`
+![ArtileEditor Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/article_editor_wireframe.png?raw=true)
 
 # New Article
 AJAX request is sent to create a new article with one empty chunk,
@@ -128,10 +119,10 @@ Alias for `/#/users/${currentUser.id}`
   `session.currentUser.id`
 
 ### `SignupForm`
-*TODO: wireframe*
+![Signup Form Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/signup_form_wireframe.png?raw=true)
 
 ### `SigninForm`
-*TODO: wireframe*
+![Signin Form Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/signin_form_wireframe.png?raw=true)
 
 
 # Homepage
@@ -146,10 +137,10 @@ Alias for `/#/users/${currentUser.id}`
       * `MainFeedItem`
 
 ### `FeaturedArticles`
-*TODO: wireframe*
+![Featured Articles Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/featured_articles_wireframe.png?raw=true)
 
 ### `MainFeed`
-*TODO: wireframe*
+![Homepage Main Feed Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/homepage_main_feed_wireframe.png?raw=true)
 
 
 
