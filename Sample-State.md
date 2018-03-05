@@ -6,7 +6,7 @@
       244: {
         id: 244,
         full_name: "Bob Robertson",
-        bio: "",
+        bio: "An honest man.",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
         creation_date: "2018-02-27 10:23:54"
         },
@@ -14,15 +14,20 @@
       417: {
         id: 417,
         full_name: "Sarah Gwondon",
-        bio: "",
+        bio: "Flying high upon the seaward slopes of Surrey.",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
         creation_date: "2018-02-27 10:23:54"
         },
 
+      // NOTE: "articles" have been fetched for the user below, indicating
+      // that his profile page has been visited.  Note also that his email address
+      // has been fetched, indicating that he is the currentUser, and
+      // he has visited the settings page.
+
       379: {
         id: 379,
         full_name: "Rex Farley",
-        bio: "",
+        bio: "A stern mastiff, staring outward into the dawn.",
         e-mail: "rex.farley@fakedomain.com",
         avatar_url: "http://www.unsplash.com/fakeimage.png",
         creation_date: "2018-02-27 10:23:54",
