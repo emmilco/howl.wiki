@@ -76,7 +76,7 @@ title "Untitled", and `currentUser` as author.  User is then shown the
 * Components:
     * `UserShowHeader`
     * `UserShowTabs`
-    * `UserShowArticleFeed`
+    * `UserShowArticleFeed` (Identical in structure and styling to MainFeed from Homepage)
       * `UserShowArticleFeedItem`
 
 # MyProfile
@@ -97,7 +97,7 @@ Alias for `/#/users/${currentUser.id}`
     * `ContentManagerArticlesFeed`
       * `ContentManagerArticlesFeedItem`
 
-*TODO: wireframe*
+![Content Manager Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/content_manager_wireframe.png?raw=true)
 
 # Settings
 
