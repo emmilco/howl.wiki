@@ -28,7 +28,7 @@ articles    #destroy     DELETE      /api/articles/:id
 articles    #howl        POST        /api/articles/:commentId/howl
 articles    #unhowl      DELETE      /api/articles/:commentId/howl
 
-comments    #index       POST        /api/articles/:articleId/comments/
+comments    #index       GET         /api/articles/:articleId/comments/
 comments    #create      POST        /api/comments/
 comments    #update      PATCH       /api/comments/:id
 comments    #destroy     DELETE      /api/comments/:id
