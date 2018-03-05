@@ -37,6 +37,7 @@
 *TODO: wireframe*
 
 # CommentsFeed
+**Note:** The CommentsFeed is rendered only on ArticleShow, and triggered by clicking a button at the bottom of the page.
 * `CommentsFeedContainer` + `CommentsFeed`
 * State:
   * `comments` fetched using `:articleId`
