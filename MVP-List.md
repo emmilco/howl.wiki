@@ -1,4 +1,4 @@
-# 1. New account creation, login, and guest/demo login
+# 1. Users / Auth
    *   Users can create account
    *   Users can login/logout
    *   Guest login
