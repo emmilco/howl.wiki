@@ -139,7 +139,9 @@ Alias for `/#/users/${currentUser.id}`
 ### `MainFeed`
 ![Homepage Main Feed Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/homepage_main_feed_wireframe.png?raw=true)
 
+# Header
 
+![Heade & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
 
 # Complete Component Hierarchy
 
