@@ -1,4 +1,3 @@
-All columns have datatype string unless otherwise specified.
 
 ## **User**
 
