@@ -1,3 +1,5 @@
+**Note:** Wireframe PDF files are located in `/docs` in the main repository.
+
 ### `Header`
 ![Header & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
 
