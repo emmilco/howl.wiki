@@ -1,4 +1,4 @@
-### Header
+### `Header`
 ![Header & NavBar Wireframe](https://github.com/emmilco/howl/blob/master/docs/wireframes/navbar_wireframe.png?raw=true)
 
 ### `ArticleHeader`
