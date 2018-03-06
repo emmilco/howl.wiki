@@ -13,7 +13,6 @@ RESOURCE    ACTION       METHOD      ROUTE
 users       #create      POST        /api/users
 users       #show        GET         /api/users/:id
 users       #update      PATCH       /api/users/:id
-users       #destroy     DELETE      /api/users/:id
 users       #follow      POST        /api/users/:userId/follow
 users       #unfollow    DELETE      /api/users/:userId/follow
 
