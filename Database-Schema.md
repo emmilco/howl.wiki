@@ -5,6 +5,7 @@ column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
 full_name | string | not null
+email | string | not null, index
 session_token | string | not null
 password_digest | string | not null
 bio | string | not null
