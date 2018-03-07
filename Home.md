@@ -1,6 +1,6 @@
 Welcome to the howl wiki!
 
-[Howl Live]() (Not yet deployed.)
+**[Howl Live](https://howlapp.herokuapp.com)**
 
 + [MVP list](https://github.com/emmilco/howl/wiki/MVP-List)
 + [Schema](https://github.com/emmilco/howl/wiki/Database-Schema)
