@@ -28,13 +28,13 @@ timestamps| datetime
 column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
-article_id | integer | not null, foreign key, indexed
+chunkable_id | integer | not null, foreign key, indexed
 content | text
 ord | integer | not null, indexed
 content_type | string | in: [paragraph, h1, h2, h3, pull_quote, block_quote, divider, image], not null, default: "paragraph"
 timestamps| datetime
 
-*chunkable_id references either Article or Comment.
+*in the first iteration, chunkable_id references an article. Eventually it will be revised to form the basis of a polymorphic association.
 
 ## **Comment**
 
