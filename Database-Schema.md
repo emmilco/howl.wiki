@@ -17,7 +17,7 @@ timestamps| datetime
 column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
-title | string | not null, default: "Untitled"
+title | string | not null, default: "untitled"
 author_id | integer | not null, foreign key, indexed
 publish_date| datetime | indexed
 timestamps| datetime
