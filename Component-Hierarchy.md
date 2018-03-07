@@ -2,9 +2,10 @@
 
 # Top Level Components
 ``` jsx
-<Root>
-  <App>
-    <Header>
+<Root />
+  <App />
+    <Header />
+    <ModalOverlay />
     < ... >
 ```
 ### `Header`
