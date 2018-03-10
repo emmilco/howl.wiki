@@ -20,6 +20,7 @@ id | integer | not null, primary key
 title | string | not null, default: "untitled"
 author_id | integer | not null, foreign key, indexed
 publish_date| datetime | indexed
+published | boolean
 timestamps| datetime
 *Note: Articles have featured images.
 
